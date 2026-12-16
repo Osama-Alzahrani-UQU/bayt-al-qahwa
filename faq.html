@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090d">
+  <script>
+    /* theme + preloader boot: runs before first paint (dark by default, saved choice wins) */
+    (function () {
+      var d = document.documentElement, t = "dark";
+      try { var s = localStorage.getItem("baq-theme"); if (s === "light" || s === "dark") { t = s; } } catch (e) {}
+      d.setAttribute("data-theme", t);
+      d.classList.add("is-loading");
+      setTimeout(function () {
+        if (d.classList.contains("is-loading")) { d.classList.remove("is-loading"); d.classList.add("is-ready"); }
+      }, 2600);
+    })();
+  </script>
+  <meta name="description" content="Answers to common questions about ordering, visiting and paying at Bayt Al Qahwa.">
+  <title>FAQ | Bayt Al Qahwa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/luxe.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/luxe.js" defer></script>
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="pl-inner">
+      <svg class="pl-logo" viewBox="0 0 64 64" focusable="false">
+        <circle class="pl-ring" cx="32" cy="32" r="31" pathLength="1"/>
+        <path class="pl-cup" pathLength="1" d="M16 28 h 26 l -2 14 q -11 6 -22 0 z"/>
+        <path class="pl-cup" pathLength="1" d="M41 31 q 9 0 7 7 q -2 5 -9 4"/>
+        <ellipse class="pl-cup" pathLength="1" cx="29" cy="28" rx="13" ry="3"/>
+        <path class="pl-cup" pathLength="1" d="M14 49 h 36"/>
+        <path class="pl-steam s1" pathLength="1" d="M24 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s2" pathLength="1" d="M30 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s3" pathLength="1" d="M36 22 q -3 -5 0 -9"/>
+      </svg>
+      <p class="pl-name">Bayt Al Qahwa</p>
+      <p class="pl-ar" lang="ar" dir="rtl">بيت القهوة</p>
+      <div class="pl-bar"><i></i></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Bayt Al Qahwa coffee cup logo" width="44" height="44">
+        <span class="brand-name">Bayt Al Qahwa</span>
+        <span class="brand-tag" lang="ar" dir="rtl">بيت القهوة</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Pages</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="specials.html">Specials</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html" aria-current="page">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Frequently asked questions</h1>
+    <p class="lead">Search the questions or select one to show its answer. Still stuck? <a href="contact.html">Contact us</a>.</p>
+    <div class="search-field">
+      <label for="faq-search">Search the questions</label>
+      <input type="search" id="faq-search" name="faq-search" placeholder="For example: parking">
+    </div>
+    <p id="faq-count" class="result-count" aria-live="polite">9 questions shown</p>
+    <p id="faq-empty" class="empty-message" hidden>No questions match your search.</p>
+
+    <section aria-labelledby="faq-group-0" class="faq-group">
+      <h2 id="faq-group-0">Ordering</h2>
+      <ul class="disclosure-list">
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-1">Can I order ahead and pick up?</button></h3>
+          <div id="faq-1" class="disclosure-panel">
+            <p>Yes. Use the <a href="order.html">order page</a>, choose a pickup time and pay at the counter.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-2">Do you deliver?</button></h3>
+          <div id="faq-2" class="disclosure-panel">
+            <p>Not yet. We only offer pickup and dine-in for now.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-3">Can I change my order after sending it?</button></h3>
+          <div id="faq-3" class="disclosure-panel">
+            <p>Call us on +966 12 555 0147 at least 15 minutes before your pickup time.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="faq-group-1" class="faq-group">
+      <h2 id="faq-group-1">Visiting</h2>
+      <ul class="disclosure-list">
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-4">Is there space for families?</button></h3>
+          <div id="faq-4" class="disclosure-panel">
+            <p>Yes. The main hall has a family section with larger tables.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-5">Do you have Wi-Fi for students?</button></h3>
+          <div id="faq-5" class="disclosure-panel">
+            <p>Yes. Free Wi-Fi is available; ask the barista for the password.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-6">Is the cafe wheelchair accessible?</button></h3>
+          <div id="faq-6" class="disclosure-panel">
+            <p>Yes. The entrance has a ramp and the counter has a lower section.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="faq-group-2" class="faq-group">
+      <h2 id="faq-group-2">Payments and offers</h2>
+      <ul class="disclosure-list">
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-7">Which payment methods do you accept?</button></h3>
+          <div id="faq-7" class="disclosure-panel">
+            <p>Mada, credit cards, Apple Pay and cash.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-8">Can I combine specials?</button></h3>
+          <div id="faq-8" class="disclosure-panel">
+            <p>No. One special per order; see the <a href="specials.html">specials page</a>.</p>
+          </div>
+        </li>
+        <li class="disclosure-item faq-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="faq-9">Do you have a student discount?</button></h3>
+          <div id="faq-9" class="disclosure-panel">
+            <p>Show your university card for 10% off any drink before 12:00.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section aria-labelledby="footer-visit">
+        <h2 id="footer-visit">Visit us</h2>
+        <p>Bayt Al Qahwa, Al-Aziziyah District</p>
+        <p>Makkah, Saudi Arabia</p>
+      </section>
+      <section aria-labelledby="footer-hours">
+        <h2 id="footer-hours">Opening hours</h2>
+        <p>Saturday to Thursday: 07:00 to 23:00</p>
+        <p>Friday: 16:00 to 23:00</p>
+      </section>
+      <section aria-labelledby="footer-contact">
+        <h2 id="footer-contact">Get in touch</h2>
+        <p>Phone: <a href="tel:+966125550147">+966 12 555 0147</a></p>
+        <p>Email: <a href="mailto:hello@baytalqahwa.example">hello@baytalqahwa.example</a></p>
+        <p><a href="contact.html">Send us a message</a></p>
+      </section>
+      <p class="copyright">&copy; <span id="year">2026</span> Bayt Al Qahwa. A CS3810 course project, Umm Al-Qura University.</p>
+    </div>
+  </footer>
+</body>
+</html>

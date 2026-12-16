@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090d">
+  <script>
+    /* theme + preloader boot: runs before first paint (dark by default, saved choice wins) */
+    (function () {
+      var d = document.documentElement, t = "dark";
+      try { var s = localStorage.getItem("baq-theme"); if (s === "light" || s === "dark") { t = s; } } catch (e) {}
+      d.setAttribute("data-theme", t);
+      d.classList.add("is-loading");
+      setTimeout(function () {
+        if (d.classList.contains("is-loading")) { d.classList.remove("is-loading"); d.classList.add("is-ready"); }
+      }, 2600);
+    })();
+  </script>
+  <meta name="description" content="Workshops, coffee tastings and community evenings at Bayt Al Qahwa.">
+  <title>Events | Bayt Al Qahwa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/luxe.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/luxe.js" defer></script>
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="pl-inner">
+      <svg class="pl-logo" viewBox="0 0 64 64" focusable="false">
+        <circle class="pl-ring" cx="32" cy="32" r="31" pathLength="1"/>
+        <path class="pl-cup" pathLength="1" d="M16 28 h 26 l -2 14 q -11 6 -22 0 z"/>
+        <path class="pl-cup" pathLength="1" d="M41 31 q 9 0 7 7 q -2 5 -9 4"/>
+        <ellipse class="pl-cup" pathLength="1" cx="29" cy="28" rx="13" ry="3"/>
+        <path class="pl-cup" pathLength="1" d="M14 49 h 36"/>
+        <path class="pl-steam s1" pathLength="1" d="M24 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s2" pathLength="1" d="M30 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s3" pathLength="1" d="M36 22 q -3 -5 0 -9"/>
+      </svg>
+      <p class="pl-name">Bayt Al Qahwa</p>
+      <p class="pl-ar" lang="ar" dir="rtl">بيت القهوة</p>
+      <div class="pl-bar"><i></i></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Bayt Al Qahwa coffee cup logo" width="44" height="44">
+        <span class="brand-name">Bayt Al Qahwa</span>
+        <span class="brand-tag" lang="ar" dir="rtl">بيت القهوة</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Pages</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="specials.html">Specials</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Upcoming events</h1>
+    <p class="lead">Join a workshop, taste new beans or enjoy an evening of poetry. Places are limited, so book through the <a href="contact.html">contact page</a>.</p>
+
+    <section aria-labelledby="calendar-title">
+      <h2 id="calendar-title">Event calendar</h2>
+      <div class="table-wrap" role="region" aria-labelledby="events-caption" tabindex="0">
+        <table>
+          <caption id="events-caption">Events in January 2027</caption>
+          <thead>
+            <tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Time</th><th scope="col" class="num">Seats</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><time datetime="2027-01-07">Thursday 7 January 2027</time></td><th scope="row">Latte art workshop</th><td>19:00 to 21:00</td><td class="num">12</td></tr>
+            <tr><td><time datetime="2027-01-16">Saturday 16 January 2027</time></td><th scope="row">Coffee cupping: Yemeni and Ethiopian beans</th><td>17:00 to 18:30</td><td class="num">16</td></tr>
+            <tr><td><time datetime="2027-01-21">Thursday 21 January 2027</time></td><th scope="row">Poetry evening in Arabic and English</th><td>20:00 to 22:00</td><td class="num">40</td></tr>
+            <tr><td><time datetime="2027-01-30">Saturday 30 January 2027</time></td><th scope="row">Barista basics for beginners</th><td>10:00 to 13:00</td><td class="num">8</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="details-title">
+      <h2 id="details-title">Event details</h2>
+      <p>Select an event to show or hide its details.</p>
+      <ul class="disclosure-list">
+        <li class="disclosure-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="event-1">Latte art workshop</button></h3>
+          <div id="event-1" class="disclosure-panel">
+            <p>Learn to steam milk and pour a heart and a tulip. All equipment is provided and you keep your practice cup.</p>
+            <p>Price SAR 120, including two drinks.</p>
+          </div>
+        </li>
+        <li class="disclosure-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="event-2">Coffee cupping: Yemeni and Ethiopian beans</button></h3>
+          <div id="event-2" class="disclosure-panel">
+            <p>Taste six coffees side by side and learn how origin and roast change the flavour.</p>
+            <p>Price SAR 60.</p>
+          </div>
+        </li>
+        <li class="disclosure-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="event-3">Poetry evening in Arabic and English</button></h3>
+          <div id="event-3" class="disclosure-panel">
+            <p>An open evening for students and local poets. Sign up on the night to read your own work.</p>
+            <p>Free entry; drinks at menu prices.</p>
+          </div>
+        </li>
+        <li class="disclosure-item">
+          <h3><button type="button" class="disclosure-button" aria-expanded="true" aria-controls="event-4">Barista basics for beginners</button></h3>
+          <div id="event-4" class="disclosure-panel">
+            <p>A hands-on morning covering grinding, tamping and pulling a good espresso shot.</p>
+            <p>Price SAR 200, certificate included.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section aria-labelledby="footer-visit">
+        <h2 id="footer-visit">Visit us</h2>
+        <p>Bayt Al Qahwa, Al-Aziziyah District</p>
+        <p>Makkah, Saudi Arabia</p>
+      </section>
+      <section aria-labelledby="footer-hours">
+        <h2 id="footer-hours">Opening hours</h2>
+        <p>Saturday to Thursday: 07:00 to 23:00</p>
+        <p>Friday: 16:00 to 23:00</p>
+      </section>
+      <section aria-labelledby="footer-contact">
+        <h2 id="footer-contact">Get in touch</h2>
+        <p>Phone: <a href="tel:+966125550147">+966 12 555 0147</a></p>
+        <p>Email: <a href="mailto:hello@baytalqahwa.example">hello@baytalqahwa.example</a></p>
+        <p><a href="contact.html">Send us a message</a></p>
+      </section>
+      <p class="copyright">&copy; <span id="year">2026</span> Bayt Al Qahwa. A CS3810 course project, Umm Al-Qura University.</p>
+    </div>
+  </footer>
+</body>
+</html>

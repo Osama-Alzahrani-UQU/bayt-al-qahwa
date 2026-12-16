@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090d">
+  <script>
+    /* theme + preloader boot: runs before first paint (dark by default, saved choice wins) */
+    (function () {
+      var d = document.documentElement, t = "dark";
+      try { var s = localStorage.getItem("baq-theme"); if (s === "light" || s === "dark") { t = s; } } catch (e) {}
+      d.setAttribute("data-theme", t);
+      d.classList.add("is-loading");
+      setTimeout(function () {
+        if (d.classList.contains("is-loading")) { d.classList.remove("is-loading"); d.classList.add("is-ready"); }
+      }, 2600);
+    })();
+  </script>
+  <meta name="description" content="A different offer every day of the week at Bayt Al Qahwa.">
+  <title>Specials | Bayt Al Qahwa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/luxe.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/luxe.js" defer></script>
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="pl-inner">
+      <svg class="pl-logo" viewBox="0 0 64 64" focusable="false">
+        <circle class="pl-ring" cx="32" cy="32" r="31" pathLength="1"/>
+        <path class="pl-cup" pathLength="1" d="M16 28 h 26 l -2 14 q -11 6 -22 0 z"/>
+        <path class="pl-cup" pathLength="1" d="M41 31 q 9 0 7 7 q -2 5 -9 4"/>
+        <ellipse class="pl-cup" pathLength="1" cx="29" cy="28" rx="13" ry="3"/>
+        <path class="pl-cup" pathLength="1" d="M14 49 h 36"/>
+        <path class="pl-steam s1" pathLength="1" d="M24 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s2" pathLength="1" d="M30 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s3" pathLength="1" d="M36 22 q -3 -5 0 -9"/>
+      </svg>
+      <p class="pl-name">Bayt Al Qahwa</p>
+      <p class="pl-ar" lang="ar" dir="rtl">بيت القهوة</p>
+      <div class="pl-bar"><i></i></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Bayt Al Qahwa coffee cup logo" width="44" height="44">
+        <span class="brand-name">Bayt Al Qahwa</span>
+        <span class="brand-tag" lang="ar" dir="rtl">بيت القهوة</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Pages</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="specials.html" aria-current="page">Specials</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="order.html">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Weekly specials</h1>
+    <p class="lead">Every day of the week has its own offer. The special for today is shown first.</p>
+
+    <section aria-labelledby="today-title">
+      <h2 id="today-title">Today's special</h2>
+      <div class="today-special" aria-live="polite">
+        <img id="today-img" src="images/latte.svg" alt="A layered latte in a tall glass" width="400" height="300">
+        <div>
+          <p id="today-day" class="role">Every day</p>
+          <h3 id="today-name">A new offer each day</h3>
+          <p id="today-desc">See the table below for the offer on each day of the week.</p>
+          <p id="today-price" class="price"></p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="week-title">
+      <h2 id="week-title">This week</h2>
+      <div class="table-wrap" role="region" aria-labelledby="specials-caption" tabindex="0">
+        <table id="specials-table">
+          <caption id="specials-caption">Specials for each day</caption>
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">Special</th><th scope="col">What you get</th><th scope="col" class="num">Price (SAR)</th></tr>
+          </thead>
+          <tbody>
+            <tr data-day="6" data-img="images/iced-latte.svg" data-alt="An iced coffee in a glass with ice cubes"><th scope="row">Saturday</th><td>Cold brew Saturday</td><td>Any cold brew with a date and tahini cookie.</td><td class="num">20</td></tr>
+            <tr data-day="0" data-img="images/latte.svg" data-alt="A layered latte in a tall glass"><th scope="row">Sunday</th><td>Saffron latte</td><td>Our latte with saffron syrup, only on Sundays.</td><td class="num">15</td></tr>
+            <tr data-day="1" data-img="images/karak.svg" data-alt="A cup of karak tea with cardamom pods"><th scope="row">Monday</th><td>Karak and croissant</td><td>A cup of karak tea with a warm butter croissant.</td><td class="num">14</td></tr>
+            <tr data-day="2" data-img="images/arabic-coffee.svg" data-alt="A dallah pouring Saudi coffee into small cups"><th scope="row">Tuesday</th><td>Two Saudi coffees for one</td><td>Bring a friend: the second finjan is free.</td><td class="num">9</td></tr>
+            <tr data-day="3" data-img="images/iced-latte.svg" data-alt="An iced latte with a red straw"><th scope="row">Wednesday</th><td>Iced Spanish latte</td><td>Our best seller over ice at a lower price.</td><td class="num">15</td></tr>
+            <tr data-day="4" data-img="images/saffron-cake.svg" data-alt="A slice of cake on a plate"><th scope="row">Thursday</th><td>Kunafa night</td><td>A kunafa cup with any hot drink.</td><td class="num">25</td></tr>
+            <tr data-day="5" data-img="images/dates.svg" data-alt="A bowl of fresh dates"><th scope="row">Friday</th><td>Family dallah</td><td>A dallah of Saudi coffee with a plate of Sukkari dates.</td><td class="num">35</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Specials cannot be combined with other offers. See the full <a href="menu.html">menu</a> for everyday prices.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section aria-labelledby="footer-visit">
+        <h2 id="footer-visit">Visit us</h2>
+        <p>Bayt Al Qahwa, Al-Aziziyah District</p>
+        <p>Makkah, Saudi Arabia</p>
+      </section>
+      <section aria-labelledby="footer-hours">
+        <h2 id="footer-hours">Opening hours</h2>
+        <p>Saturday to Thursday: 07:00 to 23:00</p>
+        <p>Friday: 16:00 to 23:00</p>
+      </section>
+      <section aria-labelledby="footer-contact">
+        <h2 id="footer-contact">Get in touch</h2>
+        <p>Phone: <a href="tel:+966125550147">+966 12 555 0147</a></p>
+        <p>Email: <a href="mailto:hello@baytalqahwa.example">hello@baytalqahwa.example</a></p>
+        <p><a href="contact.html">Send us a message</a></p>
+      </section>
+      <p class="copyright">&copy; <span id="year">2026</span> Bayt Al Qahwa. A CS3810 course project, Umm Al-Qura University.</p>
+    </div>
+  </footer>
+</body>
+</html>

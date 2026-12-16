@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090d">
+  <script>
+    /* theme + preloader boot: runs before first paint (dark by default, saved choice wins) */
+    (function () {
+      var d = document.documentElement, t = "dark";
+      try { var s = localStorage.getItem("baq-theme"); if (s === "light" || s === "dark") { t = s; } } catch (e) {}
+      d.setAttribute("data-theme", t);
+      d.classList.add("is-loading");
+      setTimeout(function () {
+        if (d.classList.contains("is-loading")) { d.classList.remove("is-loading"); d.classList.add("is-ready"); }
+      }, 2600);
+    })();
+  </script>
+  <meta name="description" content="Order your coffee and sweets online and pick them up at Bayt Al Qahwa in Makkah.">
+  <title>Order | Bayt Al Qahwa</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/luxe.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/luxe.js" defer></script>
+</head>
+<body>
+  <div class="preloader" aria-hidden="true">
+    <div class="pl-inner">
+      <svg class="pl-logo" viewBox="0 0 64 64" focusable="false">
+        <circle class="pl-ring" cx="32" cy="32" r="31" pathLength="1"/>
+        <path class="pl-cup" pathLength="1" d="M16 28 h 26 l -2 14 q -11 6 -22 0 z"/>
+        <path class="pl-cup" pathLength="1" d="M41 31 q 9 0 7 7 q -2 5 -9 4"/>
+        <ellipse class="pl-cup" pathLength="1" cx="29" cy="28" rx="13" ry="3"/>
+        <path class="pl-cup" pathLength="1" d="M14 49 h 36"/>
+        <path class="pl-steam s1" pathLength="1" d="M24 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s2" pathLength="1" d="M30 22 q -3 -5 0 -9"/>
+        <path class="pl-steam s3" pathLength="1" d="M36 22 q -3 -5 0 -9"/>
+      </svg>
+      <p class="pl-name">Bayt Al Qahwa</p>
+      <p class="pl-ar" lang="ar" dir="rtl">بيت القهوة</p>
+      <div class="pl-bar"><i></i></div>
+    </div>
+  </div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Bayt Al Qahwa coffee cup logo" width="44" height="44">
+        <span class="brand-name">Bayt Al Qahwa</span>
+        <span class="brand-tag" lang="ar" dir="rtl">بيت القهوة</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Pages</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="specials.html">Specials</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="order.html" aria-current="page">Order</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Order for pickup</h1>
+    <p class="lead">Order now and collect at the counter. You pay when you pick up. Fields marked "required" must be filled in.</p>
+
+    <section aria-labelledby="order-form-title">
+      <h2 id="order-form-title">Your order</h2>
+      <form id="order-form" novalidate>
+        <fieldset>
+          <legend>What would you like?</legend>
+          <div class="field">
+            <label for="item">Drink or sweet (required)</label>
+            <select id="item" name="item" required aria-describedby="item-error">
+              <option value="">Choose an item</option>
+                <option value="0" data-price="9">Saudi coffee with saffron (SAR 9)</option>
+                <option value="1" data-price="28">Dallah of Saudi coffee (SAR 28)</option>
+                <option value="2" data-price="10">Espresso (SAR 10)</option>
+                <option value="3" data-price="15">Cappuccino (SAR 15)</option>
+                <option value="4" data-price="16">Caffe latte (SAR 16)</option>
+                <option value="5" data-price="17">Spanish latte (SAR 17)</option>
+                <option value="6" data-price="8">Karak tea (SAR 8)</option>
+                <option value="7" data-price="17">Iced latte (SAR 17)</option>
+                <option value="8" data-price="19">Iced Spanish latte (SAR 19)</option>
+                <option value="9" data-price="18">Cold brew (SAR 18)</option>
+                <option value="10" data-price="14">Mint lemonade (SAR 14)</option>
+                <option value="11" data-price="16">Saffron cake (SAR 16)</option>
+                <option value="12" data-price="18">Kunafa cup (SAR 18)</option>
+                <option value="13" data-price="7">Date and tahini cookie (SAR 7)</option>
+                <option value="14" data-price="9">Butter croissant (SAR 9)</option>
+                <option value="15" data-price="12">Plate of Sukkari dates (SAR 12)</option>
+            </select>
+            <p id="item-error" class="field-error"></p>
+          </div>
+          <fieldset class="field">
+            <legend class="field-label">Size</legend>
+            <div class="choice-row">
+              <label><input type="radio" name="size" value="0" checked> Regular</label>
+              <label><input type="radio" name="size" value="4"> Large (+ SAR 4)</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label><input type="checkbox" id="extra" name="extra" value="3"> Add an extra espresso shot (+ SAR 3)</label>
+          </div>
+          <div class="field">
+            <label for="qty">Quantity (required)</label>
+            <span id="qty-hint" class="hint">A whole number from 1 to 20.</span>
+            <input type="number" id="qty" name="qty" value="1" min="1" max="20" step="1" required aria-describedby="qty-hint qty-error">
+            <p id="qty-error" class="field-error"></p>
+          </div>
+          <p class="order-total">Total: <output id="order-total" for="item qty extra" aria-live="polite">SAR 0</output></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="field">
+            <label for="name">Full name (required)</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <p id="name-error" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Mobile number (required)</label>
+            <span id="phone-hint" class="hint">Ten digits starting with 05, for example 0551234567.</span>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" required aria-describedby="phone-hint phone-error">
+            <p id="phone-error" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email (required)</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <p id="email-error" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="pickup">Pickup time (required)</label>
+            <span id="pickup-hint" class="hint">Between 07:00 and 23:00.</span>
+            <input type="time" id="pickup" name="pickup" required aria-describedby="pickup-hint pickup-error">
+            <p id="pickup-error" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="notes">Notes for the barista (optional)</label>
+            <span id="notes-count" class="hint counter">0 of 200 characters</span>
+            <textarea id="notes" name="notes" rows="3" aria-describedby="notes-count notes-error"></textarea>
+            <p id="notes-error" class="field-error"></p>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="primary">Place order</button>
+        <div id="order-status" class="form-status" role="status"></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <section aria-labelledby="footer-visit">
+        <h2 id="footer-visit">Visit us</h2>
+        <p>Bayt Al Qahwa, Al-Aziziyah District</p>
+        <p>Makkah, Saudi Arabia</p>
+      </section>
+      <section aria-labelledby="footer-hours">
+        <h2 id="footer-hours">Opening hours</h2>
+        <p>Saturday to Thursday: 07:00 to 23:00</p>
+        <p>Friday: 16:00 to 23:00</p>
+      </section>
+      <section aria-labelledby="footer-contact">
+        <h2 id="footer-contact">Get in touch</h2>
+        <p>Phone: <a href="tel:+966125550147">+966 12 555 0147</a></p>
+        <p>Email: <a href="mailto:hello@baytalqahwa.example">hello@baytalqahwa.example</a></p>
+        <p><a href="contact.html">Send us a message</a></p>
+      </section>
+      <p class="copyright">&copy; <span id="year">2026</span> Bayt Al Qahwa. A CS3810 course project, Umm Al-Qura University.</p>
+    </div>
+  </footer>
+</body>
+</html>
